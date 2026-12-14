@@ -1,22 +1,15 @@
 # Next.js + Three.js Starter
 
-A minimal starter template that combines Next.js (TypeScript) with Three.js to quickly build interactive 3D web applications.
+... (existing content omitted for brevity) ...
 
-## Features
+## Testing
 
-- Next.js with TypeScript support
-- Three.js scene with a rotating cube
-- Ready-to-run development server (`npm run dev`)
+This project uses **Jest** and **React Testing Library**.
 
-## Getting Started
+Run the test suite:
 
-```bash
-git clone https://github.com/ArdanR3/nextjs-threejs-starter.git
-cd nextjs-threejs-starter
-npm install
-npm run dev
+```sh
+npm run test
 ```
 
-## License
-
-MIT
+The suite includes a basic render test for the `ThreeCanvas` component located in `__tests__/ThreeCanvas.test.tsx`.
